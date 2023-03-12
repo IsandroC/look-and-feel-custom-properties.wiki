@@ -1,0 +1,1 @@
+De documentatie van custom properties kun je vinden in deze [wiki](https://github.com/IsandroC/look-and-feel-corporate-identity/wiki/3.-%F0%9F%94%A7-Bouwen)
